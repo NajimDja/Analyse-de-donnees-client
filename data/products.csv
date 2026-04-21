@@ -1,0 +1,101 @@
+product_id,product_name,category,subcategory,price
+PROD001,Running Shoes Pro,Clothing,Shoes,103.41
+PROD002,Ceramic Vase,Home,Decor,341.41
+PROD003,Non-Stick Pan,Home,Kitchen,89.67
+PROD004,"UltraBook 14""",Electronics,Laptops,311.24
+PROD005,Marvel Heroes Vol.1,Books,Comics,233.35
+PROD006,Air Purifier,Home,Appliances,350.62
+PROD007,Smartphone X200,Electronics,Phones,230.23
+PROD008,Bookshelf Oak,Home,Furniture,266.96
+PROD009,Scented Candle Set,Home,Decor,403.6
+PROD010,Bamboo Cutting Board,Home,Kitchen,175.56
+PROD011,Football Training Kit,Sports,Team Sports,400.25
+PROD012,Budget Phone Plus,Electronics,Phones,211.52
+PROD013,Leather Oxford Shoes,Clothing,Shoes,365.14
+PROD014,Gym Duffle Bag,Sports,Gear,19.37
+PROD015,The Power of Habit,Books,Non-Fiction,55.08
+PROD016,DC Universe Collection,Books,Comics,346.36
+PROD017,Robot Vacuum,Home,Appliances,76.22
+PROD018,Wall Art Print,Home,Decor,499.09
+PROD019,Decorative Mirror,Home,Decor,155.52
+PROD020,5G Pro Max,Electronics,Phones,274.4
+PROD021,Resistance Bands Set,Sports,Gear,392.49
+PROD022,Throw Pillow Cover,Home,Decor,10.56
+PROD023,DSLR Camera Kit,Electronics,Cameras,92.48
+PROD024,Weight Lifting Gloves,Sports,Gear,150.04
+PROD025,Classic Chino Pants,Clothing,Men,258.51
+PROD026,Woven Basket,Home,Decor,334.71
+PROD027,The Lost Kingdom,Books,Fiction,430.3
+PROD028,A Brief History of Time,Books,Non-Fiction,350.04
+PROD029,Office Desk Chair,Home,Furniture,323.81
+PROD030,Jump Rope Pro,Sports,Gear,396.29
+PROD031,Stand Mixer,Home,Appliances,270.06
+PROD032,Kids Zip Hoodie,Clothing,Kids,341.69
+PROD033,Cotton Playsuit,Clothing,Kids,445.76
+PROD034,"Gaming Laptop 15""",Electronics,Laptops,401.61
+PROD035,Thinking Fast & Slow,Books,Non-Fiction,229.14
+PROD036,Electric Kettle,Home,Kitchen,163.16
+PROD037,School Backpack,Clothing,Kids,447.1
+PROD038,Waterproof Jacket,Clothing,Kids,134.01
+PROD039,Mirrorless Camera,Electronics,Cameras,364.01
+PROD040,Basketball,Sports,Team Sports,406.73
+PROD041,Ceramic Vase,Home,Decor,118.75
+PROD042,Manga Adventures,Books,Comics,328.86
+PROD043,Sapiens,Books,Non-Fiction,135.82
+PROD044,Graphic Novel Anthology,Books,Comics,188.88
+PROD045,Compact Smartphone,Electronics,Phones,415.12
+PROD046,Yoga Mat Premium,Sports,Fitness,408.63
+PROD047,Bedtime Stories,Books,Children,460.76
+PROD048,Stainless Steel Pot,Home,Kitchen,487.91
+PROD049,Midnight in Paris,Books,Fiction,340.63
+PROD050,Rugged Phone,Electronics,Phones,58.61
+PROD051,Echoes of Time,Books,Fiction,449.85
+PROD052,Espresso Machine,Home,Appliances,33.15
+PROD053,Atomic Habits,Books,Non-Fiction,445.88
+PROD054,The Silent House,Books,Fiction,413.64
+PROD055,Beyond the Horizon,Books,Fiction,392.92
+PROD056,Letters to No One,Books,Fiction,448.98
+PROD057,Action Cam 4K,Electronics,Cameras,407.26
+PROD058,Side Table,Home,Furniture,196.7
+PROD059,The Lost Kingdom,Books,Fiction,214.74
+PROD060,Volleyball Net Set,Sports,Team Sports,393.0
+PROD061,Striped T-Shirt,Clothing,Kids,279.96
+PROD062,Compact Point & Shoot,Electronics,Cameras,225.11
+PROD063,The Body,Books,Non-Fiction,90.0
+PROD064,Denim Dungarees,Clothing,Kids,451.82
+PROD065,Foldable Phone,Electronics,Phones,275.44
+PROD066,Foam Roller,Sports,Gear,453.16
+PROD067,Rugby Ball,Sports,Team Sports,319.06
+PROD068,Storage Ottoman,Home,Furniture,90.71
+PROD069,Wall Shelf Set,Home,Furniture,391.31
+PROD070,Wireless Earbuds,Electronics,Accessories,82.24
+PROD071,Canvas Sneakers,Clothing,Shoes,257.65
+PROD072,USB-C Hub,Electronics,Accessories,107.57
+PROD073,Midnight in Paris,Books,Fiction,106.48
+PROD074,Sports Water Bottle,Sports,Gear,217.6
+PROD075,Echoes of Time,Books,Fiction,115.77
+PROD076,The Silent House,Books,Fiction,475.44
+PROD077,Webcam HD,Electronics,Cameras,456.8
+PROD078,Coffee Grinder,Home,Kitchen,306.0
+PROD079,Smartphone X200,Electronics,Phones,289.07
+PROD080,Laptop Stand,Electronics,Accessories,141.22
+PROD081,Folding Dining Table,Home,Furniture,282.73
+PROD082,Scented Candle Set,Home,Decor,99.33
+PROD083,Mechanical Keyboard,Electronics,Accessories,28.62
+PROD084,Floral Summer Dress,Clothing,Women,283.77
+PROD085,Dumbbells Set 10kg,Sports,Fitness,459.67
+PROD086,Instant Camera,Electronics,Cameras,22.62
+PROD087,Beyond the Horizon,Books,Fiction,229.78
+PROD088,Glass Food Containers,Home,Kitchen,446.41
+PROD089,Gym Duffle Bag,Sports,Gear,57.19
+PROD090,Hockey Stick,Sports,Team Sports,123.96
+PROD091,Resistance Bands Set,Sports,Gear,297.48
+PROD092,Budget Phone Plus,Electronics,Phones,302.65
+PROD093,The Power of Habit,Books,Non-Fiction,139.0
+PROD094,Rice Cooker,Home,Appliances,287.31
+PROD095,Camping Tent 2-Person,Sports,Outdoor,320.58
+PROD096,Indie Comics Pack,Books,Comics,9.45
+PROD097,Treadmill Compact,Sports,Fitness,444.23
+PROD098,Portable Charger,Electronics,Accessories,9.26
+PROD099,Non-Stick Pan,Home,Kitchen,224.24
+PROD100,5G Pro Max,Electronics,Phones,96.69
